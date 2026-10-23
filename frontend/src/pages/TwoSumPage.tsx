@@ -31,8 +31,9 @@ export default function TwoSumPage() {
         'http://127.0.0.1:8000/api/problems/two-sum/',
         { nums, target }
       )
-      console.log(response)
-
+      let theResult = response.data.result
+      theResult = theResult.join(',')
+      setResult(theResult)
     } catch (err) {
       console.log(err)
     }
