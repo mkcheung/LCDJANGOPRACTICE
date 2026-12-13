@@ -247,7 +247,7 @@ def merge_intervals(seqs: List[List[int]]) -> List[List[int]]:
         if start <= current[1]:
             current[1] = max(current[1], end)
         else:
-            merged.append(start, end)
+            merged.append([start, end])
 
     return merged
 
